@@ -1,2 +1,0 @@
-/usr/bin/ar qc librl_policy.a CMakeFiles/rl_policy.dir/RLPolicy_IL4_History.cpp.o
-/usr/bin/ranlib librl_policy.a

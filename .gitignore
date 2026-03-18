@@ -1,0 +1,10 @@
+# VSCode
+.vscode/
+
+# ROS build/install/log
+build/
+install/
+log/
+
+# Large simulation assets
+*.usd

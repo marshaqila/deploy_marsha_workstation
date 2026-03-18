@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/humanoid2/Marsha/ros2_ws/build/remote_controller_cpp/remote_controller_node" "TARGETS" "remote_controller_node" "DESTINATION" "lib/remote_controller_cpp")

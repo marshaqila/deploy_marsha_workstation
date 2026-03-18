@@ -1,1 +1,0 @@
-/home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs/rosidl_typesupport_fastrtps_cpp/vectornav_msgs/action/detail/mag_cal__rosidl_typesupport_fastrtps_cpp.hpp

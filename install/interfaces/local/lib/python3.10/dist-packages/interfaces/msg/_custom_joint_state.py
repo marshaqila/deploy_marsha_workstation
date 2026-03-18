@@ -1,1 +1,0 @@
-/home/humanoid2/Marsha/ros2_ws/build/interfaces/rosidl_generator_py/interfaces/msg/_custom_joint_state.py

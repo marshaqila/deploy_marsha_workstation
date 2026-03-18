@@ -1,2 +1,0 @@
-/usr/bin/ar qc libdata_interface.a CMakeFiles/data_interface.dir/ROSDataInterface.cpp.o
-/usr/bin/ranlib libdata_interface.a

@@ -1,4 +1,0 @@
-Invoking command in '/home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs -- -j16 -l16
-Invoked command in '/home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs -- -j16 -l16
-Invoking command in '/home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs
-Invoked command in '/home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs

@@ -1,2 +1,0 @@
-/usr/bin/ar qc libplanner_sm.a CMakeFiles/planner_sm.dir/StateMachine_ImitationLearning4.cpp.o
-/usr/bin/ranlib libplanner_sm.a

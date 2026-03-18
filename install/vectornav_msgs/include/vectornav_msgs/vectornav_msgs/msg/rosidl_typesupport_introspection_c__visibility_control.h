@@ -1,1 +1,0 @@
-/home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs/rosidl_typesupport_introspection_c/vectornav_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h

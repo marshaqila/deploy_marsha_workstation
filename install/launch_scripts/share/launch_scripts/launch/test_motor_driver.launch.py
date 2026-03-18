@@ -1,1 +1,0 @@
-/home/humanoid2/Marsha/ros2_ws/src/launch_scripts/launch/test_motor_driver.launch.py

@@ -1,1 +1,0 @@
-/home/humanoid2/Marsha/ros2_ws/src/interfaces/msg/KeyInfo.msg

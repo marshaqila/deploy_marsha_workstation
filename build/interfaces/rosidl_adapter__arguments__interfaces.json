@@ -1,7 +1,0 @@
-{
-  "package_name": "interfaces",
-  "non_idl_tuples": [
-    "/home/humanoid2/Marsha/ros2_ws/src/interfaces:msg/KeyInfo.msg",
-    "/home/humanoid2/Marsha/ros2_ws/src/interfaces:msg/CustomJointState.msg"
-  ]
-}

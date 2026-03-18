@@ -1,1 +1,0 @@
-/home/humanoid2/Marsha/ros2_ws/build/joint_planner/ament_cmake_core/joint_plannerConfig-version.cmake

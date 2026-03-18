@@ -1,1 +1,0 @@
-/home/humanoid2/Marsha/ros2_ws/build/ros2_xenomai_bridge/ament_cmake_core/ros2_xenomai_bridgeConfig-version.cmake

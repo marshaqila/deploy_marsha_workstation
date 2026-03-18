@@ -1,1 +1,0 @@
-/home/humanoid2/Marsha/ros2_ws/build/remote_controller_cpp/ament_cmake_core/remote_controller_cppConfig-version.cmake
