@@ -1,0 +1,2 @@
+/usr/bin/ar qc libactuator_interface.a CMakeFiles/actuator_interface.dir/ROSActuatorInterface.cpp.o
+/usr/bin/ranlib libactuator_interface.a

@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/humanoid2/Marsha/ros2_ws/install/vectornav/include/**",
+        "/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/include/**",
+        "/home/humanoid2/Marsha/ros2_ws/install/interfaces/include/**",
+        "/opt/ros/humble/include/**",
+        "/home/humanoid2/Marsha/ros2_ws/src/remote_controller_cpp/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}

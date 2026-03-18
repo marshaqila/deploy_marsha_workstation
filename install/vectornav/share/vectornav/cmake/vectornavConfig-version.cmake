@@ -1,0 +1,1 @@
+/home/humanoid2/Marsha/ros2_ws/build/vectornav/ament_cmake_core/vectornavConfig-version.cmake

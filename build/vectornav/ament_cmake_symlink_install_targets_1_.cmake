@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/humanoid2/Marsha/ros2_ws/build/vectornav/libvectornav_lib.so" "/home/humanoid2/Marsha/ros2_ws/build/vectornav/libvn_sensor_msgs_lib.so" "TARGETS" "vectornav_lib" "vn_sensor_msgs_lib" "DESTINATION" "lib")

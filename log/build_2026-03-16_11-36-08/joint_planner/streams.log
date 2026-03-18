@@ -1,0 +1,99 @@
+[0.013s] Invoking command in '/home/humanoid2/Marsha/ros2_ws/build/joint_planner': CMAKE_PREFIX_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces/lib:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/humanoid2/Marsha/ros2_ws/src/joint_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/humanoid2/Marsha/ros2_ws/install/joint_planner
+[0.043s] -- The C compiler identification is GNU 11.4.0
+[0.068s] -- The CXX compiler identification is GNU 11.4.0
+[0.072s] -- Detecting C compiler ABI info
+[0.102s] -- Detecting C compiler ABI info - done
+[0.105s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.106s] -- Detecting C compile features
+[0.106s] -- Detecting C compile features - done
+[0.107s] -- Detecting CXX compiler ABI info
+[0.147s] -- Detecting CXX compiler ABI info - done
+[0.150s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.150s] -- Detecting CXX compile features
+[0.151s] -- Detecting CXX compile features - done
+[0.151s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.223s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.250s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.259s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.274s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.276s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.279s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.284s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.289s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.308s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.310s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.342s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.353s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.369s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.372s] -- Looking for pthread.h
+[0.402s] -- Looking for pthread.h - found
+[0.403s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.437s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.438s] -- Found Threads: TRUE  
+[0.458s] -- Found interfaces: 0.0.0 (/home/humanoid2/Marsha/ros2_ws/install/interfaces/share/interfaces/cmake)
+[0.476s] -- Found rosbag2_cpp: 0.15.16 (/opt/ros/humble/share/rosbag2_cpp/cmake)
+[0.493s] -- Found vectornav_msgs: 3.0.0 (/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/share/vectornav_msgs/cmake)
+[0.550s] -- Configuring done
+[0.564s] -- Generating done
+[0.569s] -- Build files have been written to: /home/humanoid2/Marsha/ros2_ws/build/joint_planner
+[0.577s] Invoked command in '/home/humanoid2/Marsha/ros2_ws/build/joint_planner' returned '0': CMAKE_PREFIX_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces/lib:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/humanoid2/Marsha/ros2_ws/src/joint_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/humanoid2/Marsha/ros2_ws/install/joint_planner
+[0.577s] Invoking command in '/home/humanoid2/Marsha/ros2_ws/build/joint_planner': CMAKE_PREFIX_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces/lib:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/humanoid2/Marsha/ros2_ws/build/joint_planner -- -j16 -l16
+[0.600s] [ 18%] [32mBuilding CXX object src/RLPolicy/CMakeFiles/rl_policy.dir/RLPolicy_IL4_History.cpp.o[0m
+[0.600s] [ 18%] [32mBuilding CXX object src/ActuatorInterface/CMakeFiles/actuator_interface.dir/ROSActuatorInterface.cpp.o[0m
+[0.600s] [ 18%] [32mBuilding CXX object src/EventManager/CMakeFiles/event_manager.dir/EventManager.cpp.o[0m
+[0.762s] [ 25%] [32m[1mLinking CXX static library libevent_manager.a[0m
+[0.812s] [ 25%] Built target event_manager
+[0.850s] [ 31%] [32mBuilding CXX object src/FSM/CMakeFiles/fsm.dir/FSM.cpp.o[0m
+[0.858s] [ 37%] [32mBuilding CXX object src/DataInterface/CMakeFiles/data_interface.dir/ROSDataInterface.cpp.o[0m
+[1.027s] [ 43%] [32m[1mLinking CXX static library libfsm.a[0m
+[1.061s] [ 43%] Built target fsm
+[3.063s] [ 50%] [32m[1mLinking CXX static library librl_policy.a[0m
+[3.080s] [ 50%] Built target rl_policy
+[3.125s] [ 56%] [32m[1mLinking CXX static library libactuator_interface.a[0m
+[3.152s] [ 56%] Built target actuator_interface
+[5.898s] [ 62%] [32m[1mLinking CXX static library libdata_interface.a[0m
+[5.915s] [ 62%] Built target data_interface
+[5.925s] [ 68%] [32mBuilding CXX object src/Planner/CMakeFiles/planner.dir/Planner.cpp.o[0m
+[10.065s] [ 75%] [32m[1mLinking CXX static library libplanner.a[0m
+[10.077s] [ 75%] Built target planner
+[10.085s] [ 81%] [32mBuilding CXX object src/StateMachine/CMakeFiles/planner_sm.dir/StateMachine_ImitationLearning4.cpp.o[0m
+[11.828s] [01m[K/home/humanoid2/Marsha/ros2_ws/src/joint_planner/src/StateMachine/StateMachine_ImitationLearning4.cpp:[m[K In member function ‘[01m[Kvirtual fsm::Status planner_sm::PlannerStateMachine::initial_state(const event_manager::Event*)[m[K’:
+[11.828s] [01m[K/home/humanoid2/Marsha/ros2_ws/src/joint_planner/src/StateMachine/StateMachine_ImitationLearning4.cpp:37:86:[m[K [01;35m[Kwarning: [m[Kconverting to ‘[01m[Kconst ParameterDescriptor[m[K’ {aka ‘[01m[Kconst rcl_interfaces::msg::ParameterDescriptor_<std::allocator<void> >[m[K’} from initializer list would use explicit constructor ‘[01m[Krcl_interfaces::msg::ParameterDescriptor_<ContainerAllocator>::ParameterDescriptor_(rosidl_runtime_cpp::MessageInitialization) [with ContainerAllocator = std::allocator<void>][m[K’
+[11.828s]    37 |                 auto joint_names = [01;35m[K_node->declare_parameter<std::vector<std::string>>("hw.joint_names", {})[m[K;
+[11.828s]       |                                    [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[11.828s] [01m[K/home/humanoid2/Marsha/ros2_ws/src/joint_planner/src/StateMachine/StateMachine_ImitationLearning4.cpp:37:86:[m[K [01;36m[Knote: [m[Kin C++11 and above a default constructor can be explicit
+[14.522s] [ 87%] [32m[1mLinking CXX static library libplanner_sm.a[0m
+[14.537s] [ 87%] Built target planner_sm
+[14.547s] [ 93%] [32mBuilding CXX object CMakeFiles/joint_planner.dir/src/joint_planner_node.cpp.o[0m
+[22.938s] [100%] [32m[1mLinking CXX executable joint_planner[0m
+[23.384s] [100%] Built target joint_planner
+[23.389s] Invoked command in '/home/humanoid2/Marsha/ros2_ws/build/joint_planner' returned '0': CMAKE_PREFIX_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces/lib:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/humanoid2/Marsha/ros2_ws/build/joint_planner -- -j16 -l16
+[23.389s] Invoking command in '/home/humanoid2/Marsha/ros2_ws/build/joint_planner': CMAKE_PREFIX_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces/lib:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/humanoid2/Marsha/ros2_ws/build/joint_planner
+[23.392s] -- Install configuration: ""
+[23.392s] -- Execute custom install script
+[23.392s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/joint_planner
+[23.395s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/motion_files/chirp_signals_25s.csv
+[23.398s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/motion_files/chirp_signals_30s.csv
+[23.401s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/motion_files/eclipsoid_1.csv
+[23.403s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/motion_files/eclipsoid_2.csv
+[23.406s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//launch/joint_planner.launch.py
+[23.409s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//config/robot_controller_controlledyaw_IL.yaml
+[23.412s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//config/robot_controller_controlledyaw_IL2.yaml
+[23.414s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//config/robot_controller_controlledyaw_latest_2.yaml
+[23.417s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//config/robot_controller_data_collection_3.yaml
+[23.420s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/ament_index/resource_index/package_run_dependencies/joint_planner
+[23.422s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/ament_index/resource_index/parent_prefix_path/joint_planner
+[23.425s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/environment/ament_prefix_path.sh
+[23.428s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/environment/ament_prefix_path.dsv
+[23.430s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/environment/path.sh
+[23.433s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/environment/path.dsv
+[23.435s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/local_setup.bash
+[23.438s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/local_setup.sh
+[23.441s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/local_setup.zsh
+[23.443s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/local_setup.dsv
+[23.446s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/package.dsv
+[23.449s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/ament_index/resource_index/packages/joint_planner
+[23.451s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/cmake/joint_plannerConfig.cmake
+[23.454s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/cmake/joint_plannerConfig-version.cmake
+[23.456s] -- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/package.xml
+[23.460s] Invoked command in '/home/humanoid2/Marsha/ros2_ws/build/joint_planner' returned '0': CMAKE_PREFIX_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/humanoid2/Marsha/ros2_ws/install/interfaces/lib:/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/humanoid2/Marsha/ros2_ws/build/joint_planner

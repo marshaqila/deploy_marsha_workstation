@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/humanoid2/Marsha/ros2_ws/build/ros2_xenomai_bridge/motor_state_pub" "/home/humanoid2/Marsha/ros2_ws/build/ros2_xenomai_bridge/motor_cmd_sub" "TARGETS" "motor_state_pub" "motor_cmd_sub" "DESTINATION" "lib/ros2_xenomai_bridge")

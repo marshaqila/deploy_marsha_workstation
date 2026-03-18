@@ -1,0 +1,88 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found interfaces: 0.0.0 (/home/humanoid2/Marsha/ros2_ws/install/interfaces/share/interfaces/cmake)
+-- Found rosbag2_cpp: 0.15.16 (/opt/ros/humble/share/rosbag2_cpp/cmake)
+-- Found vectornav_msgs: 3.0.0 (/home/humanoid2/Marsha/ros2_ws/install/vectornav_msgs/share/vectornav_msgs/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/humanoid2/Marsha/ros2_ws/build/joint_planner
+[ 18%] [32mBuilding CXX object src/RLPolicy/CMakeFiles/rl_policy.dir/RLPolicy_IL4_History.cpp.o[0m
+[ 18%] [32mBuilding CXX object src/ActuatorInterface/CMakeFiles/actuator_interface.dir/ROSActuatorInterface.cpp.o[0m
+[ 18%] [32mBuilding CXX object src/EventManager/CMakeFiles/event_manager.dir/EventManager.cpp.o[0m
+[ 25%] [32m[1mLinking CXX static library libevent_manager.a[0m
+[ 25%] Built target event_manager
+[ 31%] [32mBuilding CXX object src/FSM/CMakeFiles/fsm.dir/FSM.cpp.o[0m
+[ 37%] [32mBuilding CXX object src/DataInterface/CMakeFiles/data_interface.dir/ROSDataInterface.cpp.o[0m
+[ 43%] [32m[1mLinking CXX static library libfsm.a[0m
+[ 43%] Built target fsm
+[ 50%] [32m[1mLinking CXX static library librl_policy.a[0m
+[ 50%] Built target rl_policy
+[ 56%] [32m[1mLinking CXX static library libactuator_interface.a[0m
+[ 56%] Built target actuator_interface
+[ 62%] [32m[1mLinking CXX static library libdata_interface.a[0m
+[ 62%] Built target data_interface
+[ 68%] [32mBuilding CXX object src/Planner/CMakeFiles/planner.dir/Planner.cpp.o[0m
+[ 75%] [32m[1mLinking CXX static library libplanner.a[0m
+[ 75%] Built target planner
+[ 81%] [32mBuilding CXX object src/StateMachine/CMakeFiles/planner_sm.dir/StateMachine_ImitationLearning4.cpp.o[0m
+[ 87%] [32m[1mLinking CXX static library libplanner_sm.a[0m
+[ 87%] Built target planner_sm
+[ 93%] [32mBuilding CXX object CMakeFiles/joint_planner.dir/src/joint_planner_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable joint_planner[0m
+[100%] Built target joint_planner
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/joint_planner
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/motion_files/chirp_signals_25s.csv
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/motion_files/chirp_signals_30s.csv
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/motion_files/eclipsoid_1.csv
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/lib/joint_planner/motion_files/eclipsoid_2.csv
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//launch/joint_planner.launch.py
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//config/robot_controller_controlledyaw_IL.yaml
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//config/robot_controller_controlledyaw_IL2.yaml
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//config/robot_controller_controlledyaw_latest_2.yaml
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner//config/robot_controller_data_collection_3.yaml
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/ament_index/resource_index/package_run_dependencies/joint_planner
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/ament_index/resource_index/parent_prefix_path/joint_planner
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/environment/ament_prefix_path.sh
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/environment/ament_prefix_path.dsv
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/environment/path.sh
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/environment/path.dsv
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/local_setup.bash
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/local_setup.sh
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/local_setup.zsh
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/local_setup.dsv
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/package.dsv
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/ament_index/resource_index/packages/joint_planner
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/cmake/joint_plannerConfig.cmake
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/cmake/joint_plannerConfig-version.cmake
+-- Symlinking: /home/humanoid2/Marsha/ros2_ws/install/joint_planner/share/joint_planner/package.xml

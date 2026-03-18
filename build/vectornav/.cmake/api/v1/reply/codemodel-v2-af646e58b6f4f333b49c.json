@@ -1,0 +1,148 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c31637140e828269a6b6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				},
+				{
+					"build" : "vnproglib-1.2.0.0/cpp",
+					"jsonFile" : "directory-vnproglib-1.2.0.0.cpp-957a3833b0cf7678cfb5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "vnproglib-1.2.0.0/cpp",
+					"targetIndexes" : 
+					[
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "vectornav",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "vncxx",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-866d713003e20a3921db.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vectornav::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vectornav-0f0be0668cc4740111a0.json",
+					"name" : "vectornav",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vectornav_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vectornav_lib-26861e62838cff113fe4.json",
+					"name" : "vectornav_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vectornav_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vectornav_uninstall-ca721dd67d4ff7db1958.json",
+					"name" : "vectornav_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vn_sensor_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vn_sensor_msgs-dce09013a0abb127f97b.json",
+					"name" : "vn_sensor_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "vn_sensor_msgs_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-vn_sensor_msgs_lib-dc89a8deeb0d8464119d.json",
+					"name" : "vn_sensor_msgs_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "vncxx::@e06fe4551d8b7f1f2067",
+					"jsonFile" : "target-vncxx-996c1d559efe76908390.json",
+					"name" : "vncxx",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/humanoid2/Marsha/ros2_ws/build/vectornav",
+		"source" : "/home/humanoid2/Marsha/ros2_ws/src/vectornav"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,1 @@
+/home/humanoid2/Marsha/ros2_ws/build/vectornav_msgs/rosidl_generator_cpp/vectornav_msgs/action/detail/mag_cal__traits.hpp

@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interfaces/msg/CustomJointState.msg
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/JointState.idl"
+
+module interfaces {
+  module msg {
+    struct CustomJointState {
+      sensor_msgs::msg::JointState state;
+
+      sequence<double> kp;
+
+      sequence<double> kd;
+    };
+  };
+};

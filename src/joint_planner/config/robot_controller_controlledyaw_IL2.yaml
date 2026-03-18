@@ -1,0 +1,106 @@
+joint_planner:
+  ros__parameters:
+    model:
+      action_dim: 10
+      observation_dim: 560 #390 # 39 * 10
+      observation_history_length: 10
+      action_scale:
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+        - 0.2
+      default_joint_positions:
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+        - 0.0
+
+
+# === JOINT ORDER from policy onnx ===
+# 0: L_hip_joint | default=0.0 | scale=0.3
+# 1: R_hip_joint | default=0.0 | scale=0.3
+# 2: L_hip2_joint | default=0.0 | scale=0.3
+# 3: R_hip2_joint | default=0.0 | scale=0.3
+# 4: L_thigh_joint | default=0.182 | scale=0.3
+# 5: R_thigh_joint | default=0.182 | scale=0.3
+# 6: L_calf_joint | default=-0.337 | scale=0.225
+# 7: R_calf_joint | default=-0.337 | scale=0.225
+# 8: L_toe_joint | default=0.155 | scale=0.225
+# 9: R_toe_joint | default=0.155 | scale=0.225
+
+      joint_names:
+        - "L_hip_joint"
+        - "R_hip_joint"
+        - "L_hip2_joint"
+        - "R_hip2_joint"
+        - "L_thigh_joint"
+        - "R_thigh_joint"
+        - "L_calf_joint"
+        - "R_calf_joint"
+        - "L_toe_joint"
+        - "R_toe_joint"
+       
+
+      gains:
+        kps: [120.2955, 120.2955, 175.8912, 175.8912, 187.6172, 187.6172, 90.0528, 90.0528, 47.9561, 47.9561]
+        kds: [  7.7285,   7.7285,   11.3003,   11.3003,   12.0537,   12.0537,   5.7855,   5.7855,  3.0810,  3.0810]
+
+
+      cmd_limits:
+        max_linear_velocity_x: 0.25   # m/s
+        max_linear_velocity_y: 0.0   # m/s
+        max_angular_velocity:  1.0   # rad/s
+      
+      # policy_file_path: "/home/gene/DanielWorkspace/ros2_ws/src/joint_planner/src/RLPolicy/exported_policy/latest/policy_latest_9.onnx"
+      # policy_file_path: "/home/gene/Marsha/ros2_ws/src/joint_planner/src/RLPolicy/exported_policy/Policy_IL_1.onnx"
+      policy_file_path: "/home/gene/Marsha/ros2_ws/src/joint_planner/src/RLPolicy/exported_policy/Policy_IL_2.onnx"
+
+
+      device: "cpu"
+      control_rate: 50.0
+
+      # control_rate_hz: 50.0         # Hz
+  
+    hw:
+      joint_names:
+        - "R_hip_joint"
+        - "R_hip2_joint"
+        - "R_thigh_joint"
+        - "R_calf_joint"
+        - "L_hip_joint"
+        - "L_hip2_joint"
+        - "L_thigh_joint"
+        - "L_calf_joint"
+        - "L_toe_joint"
+        - "R_toe_joint" 
+ 
+
+    default_gains:
+      kps: [120.2955, 175.8912, 187.6172, 90.0528, 120.2955, 175.8912, 187.6172, 90.0528, 47.9561, 47.9561]
+      kds: [  7.7285,   11.3003,   12.0537,   5.7855,   7.7285,   11.3003,   12.0537,   5.7855,  3.0810,  3.0810] 
+
+      
+    positions:
+      standing: [0.0, 0.0, 0.2, -0.34, 0.0, 0.0, 0.2, -0.34, 0.2, 0.2]
+      default: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+      kneeling: [0.0, 0.0, 0.0, 0.0, -0.5735, -0.5735, 1.147, 1.147, -0.5735, -0.5735]
+
+      # kalau kamu pakai ROSDataInterface CSV motion tadi
+    motion:
+      # csv_path: "/home/humanoid2/Marsha/ros2_ws/src/joint_planner/src/RLPolicy/dataset/motion_ref.csv"
+      csv_path:  "/home/gene/Marsha/ros2_ws/src/joint_planner/src/RLPolicy/dataset/motion_ref_2.csv"
+
+      loop: true
+      fps: 50.0

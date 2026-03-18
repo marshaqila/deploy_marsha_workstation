@@ -1,0 +1,2 @@
+source;share/joint_planner/environment/ament_prefix_path.sh
+source;share/joint_planner/environment/path.sh

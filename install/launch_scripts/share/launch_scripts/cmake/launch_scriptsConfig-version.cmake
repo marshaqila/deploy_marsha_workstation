@@ -1,0 +1,1 @@
+/home/humanoid2/Marsha/ros2_ws/build/launch_scripts/ament_cmake_core/launch_scriptsConfig-version.cmake

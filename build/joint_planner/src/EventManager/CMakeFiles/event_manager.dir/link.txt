@@ -1,0 +1,2 @@
+/usr/bin/ar qc libevent_manager.a CMakeFiles/event_manager.dir/EventManager.cpp.o
+/usr/bin/ranlib libevent_manager.a

@@ -1,0 +1,25 @@
+joint_planner:
+  ros__parameters:
+    hw:
+      joint_names:
+        - "R_hip_joint"
+        - "R_hip2_joint"
+        - "R_thigh_joint"
+        - "R_calf_joint"
+        - "L_hip_joint"
+        - "L_hip2_joint"
+        - "L_thigh_joint"
+        - "L_calf_joint"
+        - "L_toe_joint"
+        - "R_toe_joint"
+
+    default_gains:
+      kps: [250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0]
+      kds: [  10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0] 
+      
+    positions:
+      standing: [0.0, 0.0, 0.2, -0.34, 0.0, 0.0, 0.2, -0.34, 0.2, 0.2]
+      default: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+      kneeling: [0.0, 0.0, 0.0, 0.0, -0.5735, -0.5735, 1.147, 1.147, -0.5735, -0.5735]
+
+    
